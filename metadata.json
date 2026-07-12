@@ -1,0 +1,6 @@
+{
+  "name": "BuzzNa D74",
+  "description": "Offline-first, multi-tenant Enterprise Operating System (POS/BOS) for MSMEs with ledger accounting, role-based controls, and transaction engines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
